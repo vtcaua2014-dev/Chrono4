@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chrono</string>
+    <string name="auto_dim_opacity">Diminuir Opacidade Auto</string>
+    <string name="background_color">Cor De Fundo</string>
+    <string name="close_menu">Fechar Menu</string>
+    <string name="close_timer">Fechar Cronômetro</string>
+    <string name="color_opacity">Opacidade da Cor de Fundo</string>
+    <string name="counter_size">Tamanho do Contador</string>
+    <string name="rolling_animation">Animação de Rolagem</string>
+    <string name="show_milliseconds">Mostrar Milissegundos</string>
+</resources>

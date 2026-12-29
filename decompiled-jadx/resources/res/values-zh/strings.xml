@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chrono</string>
+    <string name="auto_dim_opacity">自动调低不透明度</string>
+    <string name="background_color">背景颜色</string>
+    <string name="close_menu">关闭菜单</string>
+    <string name="close_timer">关闭计时器</string>
+    <string name="color_opacity">背景颜色不透明度</string>
+    <string name="counter_size">计数器大小</string>
+    <string name="rolling_animation">滚动动画</string>
+    <string name="show_milliseconds">显示毫秒</string>
+</resources>

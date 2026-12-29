@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chrono</string>
+    <string name="auto_dim_opacity">Auto Dim Opacity</string>
+    <string name="background_color">Background Color</string>
+    <string name="close_menu">Close Menu</string>
+    <string name="close_timer">Close Timer</string>
+    <string name="color_opacity">Background Color Opacity</string>
+    <string name="counter_size">Counter Size</string>
+    <string name="rolling_animation">Rolling Animation</string>
+    <string name="show_milliseconds">Show Milliseconds</string>
+</resources>
